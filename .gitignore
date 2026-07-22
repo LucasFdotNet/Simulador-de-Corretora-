@@ -1,0 +1,11 @@
+# Pastas do Visual Studio e compilação do .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Pastas do React/Node
+node_modules/
+dist/
+.env

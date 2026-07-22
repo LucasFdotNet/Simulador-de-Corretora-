@@ -1,0 +1,166 @@
+/* Reset básico e tipografia */
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8fafc; /* Fundo mais suave e moderno */
+  color: #334155; 
+}
+
+.dashboard {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Cabeçalho mais arredondado e elegante */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  color: white;
+  padding: 20px 30px;
+  border-radius: 16px; /* Mais arredondado */
+  margin-bottom: 30px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+.account-info {
+  display: flex;
+  gap: 20px;
+  font-weight: 600;
+}
+
+.balance {
+  color: #4ade80; /* Verde mais vibrante */
+}
+
+/* Layout Principal */
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* Cards super modernos */
+.boleta-card, .portfolio-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px; /* Canto bem arredondado */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+  border: 1px solid #e2e8f0;
+}
+
+/* Consertando os títulos que estavam sumindo (forçando cor escura) */
+.boleta-card h2, .portfolio-card h2 {
+  margin-top: 0;
+  color: #0f172a !important; /* Força uma cor bem escura ignorando o index.css do Vite */
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 10px;
+}
+
+.portfolio-card p {
+  color: #64748b;
+}
+
+/* Formulários */
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #334155; 
+  font-size: 0.95rem;
+}
+
+/* Consertando os inputs escuros do print */
+.form-group input, .form-group select {
+  padding: 12px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px; /* Inputs arredondados */
+  font-size: 1rem;
+  background-color: #f8fafc; /* Força fundo claro */
+  color: #0f172a; /* Força texto escuro */
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus, .form-group select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Botão */
+button {
+  width: 100%;
+  padding: 14px;
+  color: white;
+  border: none;
+  border-radius: 12px; /* Botão arredondado */
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: transform 0.1s, background-color 0.2s;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.btn-buy { background-color: #2563eb; }
+.btn-buy:hover { background-color: #1d4ed8; }
+.btn-sell { background-color: #dc2626; }
+.btn-sell:hover { background-color: #b91c1c; }
+
+/* Lista da Carteira */
+.position-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.position-list li {
+  padding: 12px 15px;
+  border-bottom: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: space-between;
+  color: #334155;
+  font-weight: 500;
+}
+
+.chart-container {
+  margin-top: 25px;
+}
+
+/* Responsividade para Mobile */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .account-info {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .content {
+    grid-template-columns: 1fr; /* Muda para 1 coluna no celular */
+  }
+}

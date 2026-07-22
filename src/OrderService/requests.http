@@ -1,0 +1,17 @@
+### 1. Consultar Carteira ANTES da ordem (Deve retornar R$ 10.000,00 e Nenhuma ação)
+GET http://localhost:5160/api/portfolio/CLI-12345
+
+### 2. Enviar nova ordem de compra (Custo total: 100 * 35.50 = R$ 3.550,00)
+POST http://localhost:5078/api/orders
+Content-Type: application/json
+
+{
+  "clientId": "CLI-12345",
+  "ticker": "PETR4",
+  "side": "BUY",
+  "quantity": 100,
+  "price": 35.50
+}
+
+### 3. Consultar Carteira DEPOIS da ordem (O saldo deve cair para R$ 6.450,00 e PETR4 deve aparecer)
+GET http://localhost:5160/api/portfolio/CLI-12345
