@@ -5,8 +5,16 @@ using PortfolioService.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// 1. Adiciona o serviço do CORS na etapa de Build
-builder.Services.AddCors();
+// 👇 NOVA CONFIGURAÇÃO DE CORS (Restrita à Vercel)
+builder.Services.AddCors(options =>
+{
+    options.AddDefaultPolicy(policy =>
+    {
+        policy.WithOrigins("https://simulador-de-corretora.vercel.app")
+              .AllowAnyHeader()
+              .AllowAnyMethod();
+    });
+});
 
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseInMemoryDatabase("PortfolioDb"));
@@ -15,8 +23,8 @@ builder.Services.AddHostedService<Worker>();
 
 var app = builder.Build();
 
-// 2. Ativa o middleware do CORS (OBRIGATÓRIO SER ANTES DO app.MapGet)
-app.UseCors(x => x.AllowAnyOrigin().AllowAnyMethod().AllowAnyHeader());
+// 👇 ATIVAÇÃO DO CORS (Obrigatório antes do MapGet)
+app.UseCors();
 
 app.MapGet("/api/portfolio/{clientId}", async (string clientId, AppDbContext db) =>
 {

@@ -4,9 +4,9 @@ import './App.css'
 
 const CLIENT_ID = "CLI-12345";
 
-// 👇 ATENÇÃO: Substitua pelas portas corretas do seu backend!
-const ORDER_API_URL = "http://localhost:5078/api/orders";
-const PORTFOLIO_API_URL = "http://localhost:5160/api/portfolio";
+// 👇 ATENÇÃO: URLs oficiais de produção na Azure!
+const ORDER_API_URL = "https://orderservice-xp-furini.azurewebsites.net/api/orders";
+const PORTFOLIO_API_URL = "https://portfolioservice-xp-furini.azurewebsites.net/api/portfolio";
 
 const COLORS = ['#0088FE', '#00C49F', '#FFBB28', '#FF8042', '#8884d8'];
 

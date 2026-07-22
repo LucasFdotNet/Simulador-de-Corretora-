@@ -13,9 +13,23 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 
 // Injeção de Dependência do nosso MessageBus
 builder.Services.AddSingleton<IMessageBus, RabbitMqBus>();
-builder.Services.AddCors();
+
+// 👇 NOVA CONFIGURAÇÃO DE CORS (Restrita à Vercel)
+builder.Services.AddCors(options =>
+{
+    options.AddDefaultPolicy(policy =>
+    {
+        policy.WithOrigins("https://simulador-de-corretora.vercel.app")
+              .AllowAnyHeader()
+              .AllowAnyMethod();
+    });
+});
+
 var app = builder.Build();
-app.UseCors(x => x.AllowAnyOrigin().AllowAnyMethod().AllowAnyHeader());
+
+// 👇 ATIVAÇÃO DO CORS
+app.UseCors();
+
 // Endpoint para enviar a ordem
 app.MapPost("/api/orders", async (Order input, AppDbContext db, IMessageBus bus) =>
 {

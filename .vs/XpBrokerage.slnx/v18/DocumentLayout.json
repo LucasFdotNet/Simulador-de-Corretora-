@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\ESTUDO\\XpBrokerageSimulation\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{19AA70F3-0A52-FB93-4DFF-A905383E8390}|src\\ExecutionService\\ExecutionService.csproj|c:\\estudo\\xpbrokeragesimulation\\src\\executionservice\\executionservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{19AA70F3-0A52-FB93-4DFF-A905383E8390}|src\\ExecutionService\\ExecutionService.csproj|solutionrelative:src\\executionservice\\executionservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19AA70F3-0A52-FB93-4DFF-A905383E8390}|src\\ExecutionService\\ExecutionService.csproj|c:\\estudo\\xpbrokeragesimulation\\src\\executionservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19AA70F3-0A52-FB93-4DFF-A905383E8390}|src\\ExecutionService\\ExecutionService.csproj|solutionrelative:src\\executionservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F5D6AFB2-2E56-5C19-23C2-7D0AC365D2F9}|src\\OrderService\\OrderService.csproj|c:\\estudo\\xpbrokeragesimulation\\src\\orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F5D6AFB2-2E56-5C19-23C2-7D0AC365D2F9}|src\\OrderService\\OrderService.csproj|solutionrelative:src\\orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -43,6 +51,31 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ExecutionService.csproj",
+              "DocumentMoniker": "C:\\ESTUDO\\XpBrokerageSimulation\\src\\ExecutionService\\ExecutionService.csproj",
+              "RelativeDocumentMoniker": "src\\ExecutionService\\ExecutionService.csproj",
+              "ToolTip": "C:\\ESTUDO\\XpBrokerageSimulation\\src\\ExecutionService\\ExecutionService.csproj",
+              "RelativeToolTip": "src\\ExecutionService\\ExecutionService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-22T02:42:44.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ESTUDO\\XpBrokerageSimulation\\src\\ExecutionService\\Program.cs",
+              "RelativeDocumentMoniker": "src\\ExecutionService\\Program.cs",
+              "ToolTip": "C:\\ESTUDO\\XpBrokerageSimulation\\src\\ExecutionService\\Program.cs",
+              "RelativeToolTip": "src\\ExecutionService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T02:40:04.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\ESTUDO\\XpBrokerageSimulation\\src\\OrderService\\Program.cs",
               "RelativeDocumentMoniker": "src\\OrderService\\Program.cs",
@@ -50,8 +83,7 @@
               "RelativeToolTip": "src\\OrderService\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T02:15:01.231Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-22T02:15:01.231Z"
             }
           ]
         }
